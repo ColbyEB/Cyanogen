@@ -57,12 +57,12 @@ struct Voice {
   uint16_t phase;
 };
 
-boolean left_hand = true;
+boolean left_hand = false;
 
 
 Voice voices[10] = {
   { false, (uint16_t)(261.63f * 65536.0f / SAMPLE_RATE + 0.5f), 0 },  // C4
-  { false, (uint16_t)(294.10f * 65536.0f / SAMPLE_RATE + 0.5f), 0 },  // D4
+  { false, (uint16_t)(293.66f * 65536.0f / SAMPLE_RATE + 0.5f), 0 },  // D4
   { false, (uint16_t)(329.63f * 65536.0f / SAMPLE_RATE + 0.5f), 0 },  // E4
   { false, (uint16_t)(349.23f * 65536.0f / SAMPLE_RATE + 0.5f), 0 },  // F4
   { false, (uint16_t)(392.00f * 65536.0f / SAMPLE_RATE + 0.5f), 0 },  // G4
